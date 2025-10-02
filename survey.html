@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>運動習慣調查問卷</title>
+    </head>
+<body>
+
+    <h1>運動習慣調查問卷</h1>
+    <p>親愛的同學您好：</p>
+    <p>這是一份關於了解校園內運動習慣的問卷，目的是為了提供更好的運動資源與建議。本問卷採<strong>匿名</strong>方式，資料僅供統計分析使用，請放心填答。感謝您的幫忙！</p>
+
+    <hr>
+
+    <form>
+        <fieldset>
+            <legend><h2>基礎資訊</h2></legend>
+
+            <label for="gender">1. 你的<strong>性別</strong>是？</label><br>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">男</label><br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">女</label><br>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">其他 / 不便透露</label><br><br>
+
+            <label for="grade">2. 你目前就讀的<strong>年級</strong>是？</label><br>
+            <select id="grade" name="grade" required>
+                <option value="" disabled selected>請選擇</option>
+                <option value="freshman">大一</option>
+                <option value="sophomore">大二</option>
+                <option value="junior">大三</option>
+                <option value="senior">大四</option>
+            </select><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend><h2>運動頻率與時長</h2></legend>
+
+            <label>3. 你<strong>平均每週</strong>會運動<strong>幾次</strong>？</label><br>
+            <input type="radio" id="freq0" name="frequency" value="0" required> <label for="freq0">0 次</label><br>
+            <input type="radio" id="freq1_2" name="frequency" value="1-2"> <label for="freq1_2">1-2 次</label><br>
+            <input type="radio" id="freq3_4" name="frequency" value="3-4"> <label for="freq3_4">3-4 次</label><br>
+            <input type="radio" id="freq5_plus" name="frequency" value="5+"> <label for="freq5_plus">5 次或以上</label><br><br>
+
+            <label>4. 你<strong>每次</strong>運動的平均<strong>時長</strong>約為多久？</label><br>
+            <input type="radio" id="dur30m" name="duration" value="<30" required> <label for="dur30m">少於 30 分鐘</label><br>
+            <input type="radio" id="dur30_60" name="duration" value="30-60"> <label for="dur30_60">30 - 60 分鐘</label><br>
+            <input type="radio" id="dur60_90" name="duration" value="60-90"> <label for="dur60_90">60 - 90 分鐘</label><br>
+            <input type="radio" id="dur90_plus" name="duration" value="90+"> <label for="dur90_plus">90 分鐘以上</label><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend><h2>運動類型與偏好</h2></legend>
+
+            <label>5. 你最常從事的<strong>運動類型</strong>是？（可複選）</label><br>
+            <input type="checkbox" id="type_cardio" name="sport_type" value="cardio"> <label for="type_cardio">有氧運動（如：跑步、游泳、騎自行車）</label><br>
+            <input type="checkbox" id="type_ball" name="sport_type" value="ball"> <label for="type_ball">球類運動（如：籃球、羽毛球、排球）</label><br>
+            <input type="checkbox" id="type_strength" name="sport_type" value="strength"> <label for="type_strength">肌力訓練（如：舉重、重訓、徒手訓練）</label><br>
+            <input type="checkbox" id="type_yoga" name="sport_type" value="yoga"> <label for="type_yoga">伸展/身心運動（如：瑜伽、皮拉提斯）</label><br>
+            <input type="checkbox" id="type_none" name="sport_type" value="none"> <label for="type_none">沒有固定運動習慣</label><br>
+            <input type="checkbox" id="type_other_check" name="sport_type" value="other_check"> <label for="type_other_check">其他 (請於下方說明)</label><br>
+            <input type="text" id="type_other_text" name="sport_type_other" placeholder="請簡述其他類型"><br><br>
+
+            <label>6. 你最喜歡的<strong>運動場所</strong>是？</label><br>
+            <input type="radio" id="loc_outdoor" name="location" value="outdoor" required> <label for="loc_outdoor">戶外（如：公園、操場）</label><br>
+            <input type="radio" id="loc_school" name="location" value="school"> <label for="loc_school">校內體育設施（如：體育館、健身房）</label><br>
+            <input type="radio" id="loc_gym" name="location" value="gym"> <label for="loc_gym">校外商業健身房</label><br>
+            <input type="radio" id="loc_home" name="location" value="home"> <label for="loc_home">家中或宿舍</label><br>
+            <input type="radio" id="loc_other" name="location" value="other"> <label for="loc_other">其他</label><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend><h2>運動阻礙</h2></legend>
+
+            <label>7. **阻礙你規律運動**的主要原因是什麼？（請選出最重要的 2 項）</label><br>
+            <input type="checkbox" id="bar_time" name="barrier" value="time"> <label for="bar_time">時間不夠（課業、打工、社團忙碌）</label><br>
+            <input type="checkbox" id="bar_lack_motivation" name="barrier" value="motivation"> <label for="bar_lack_motivation">缺乏動力或懶惰</label><br>
+            <input type="checkbox" id="bar_no_partner" name="barrier" value="partner"> <label for="bar_no_partner">缺乏同伴一起運動</label><br>
+            <input type="checkbox" id="bar_no_knowledge" name="barrier" value="knowledge"> <label for="bar_no_knowledge">缺乏運動知識或不知道如何開始</label><br>
+            <input type="checkbox" id="bar_fatigue" name="barrier" value="fatigue"> <label for="bar_fatigue">身體疲勞或健康問題</label><br>
+            <input type="checkbox" id="bar_cost" name="barrier" value="cost"> <label for="bar_cost">費用考量</label><br>
+            <input type="checkbox" id="bar_other_check" name="barrier" value="other_check"> <label for="bar_other_check">其他 (請於下方說明)</label><br>
+            <input type="text" id="bar_other_text" name="barrier_other" placeholder="請簡述其他原因"><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend><h2>自評與建議</h2></legend>
+
+            <label>8. 整體而言，你對自己目前的<strong>運動習慣感到滿意</strong>嗎？</label><br>
+            <input type="radio" id="sat_v_high" name="satisfaction" value="very_satisfied" required> <label for="sat_v_high">非常滿意</label><br>
+            <input type="radio" id="sat_high" name="satisfaction" value="satisfied"> <label for="sat_high">滿意</label><br>
+            <input type="radio" id="sat_mid" name="satisfaction" value="neutral"> <label for="sat_mid">普通</label><br>
+            <input type="radio" id="sat_low" name="satisfaction" value="dissatisfied"> <label for="sat_low">不太滿意</label><br>
+            <input type="radio" id="sat_v_low" name="satisfaction" value="very_dissatisfied"> <label for="sat_v_low">非常不滿意</label><br><br>
+
+            <label for="suggestion">9. 你認為學校可以提供哪些<strong>資源或活動</strong>來鼓勵同學多運動？</label><br>
+            <textarea id="suggestion" name="suggestion" rows="4" cols="50" placeholder="請在此輸入您的建議..."></textarea><br><br>
+        </fieldset>
+
+        <button type="submit">提交問卷</button>
+        <button type="reset">重新填寫</button>
+
+    </form>
+    <hr>
+    <footer>
+        <p>感謝您的時間與配合。</p>
+    </footer>
+
+</body>
+</html>
